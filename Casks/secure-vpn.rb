@@ -1,8 +1,8 @@
 # Secure VPN for Mac. scripts/release.sh fills in the version, the build and the disk
 # image's checksum with every release, in the tap's Casks/secure-vpn.rb.
 cask "secure-vpn" do
-  version "2.1.1,38"
-  sha256 "cccf5908eb0a1781b4b02cfe0c83dd492be50d7b6eaf5833e2d98d9a87c53311"
+  version "2.2.0,39"
+  sha256 "4121d737995ef01d531d0c5dcf958d9fbf1ed9358cfa3d18be6731f7d03e1693"
 
   url "https://securevpn.io/download/mac/SecureVPN-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Secure VPN"
